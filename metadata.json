@@ -1,0 +1,6 @@
+{
+  "name": "NewsPulse AI",
+  "description": "A professional real-time news aggregation platform with deep AI-powered summarization, fact-checking, bias detection, chatbots, and advanced developer resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
